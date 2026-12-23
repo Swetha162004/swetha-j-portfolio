@@ -1,0 +1,149 @@
+export const profile = {
+  name: 'Swetha J',
+  role: 'Full Stack Web Developer',
+  tagline: 'WordPress, React & Spring Boot',
+  about:
+    'Web Developer with 2 years of experience building responsive websites and web apps with WordPress, WooCommerce, React.js, Next.js, Spring Boot and MySQL. Focused on clean, mobile-friendly design, fast page loads and well-tested features, from planning and building to debugging and deploying for clients.',
+  phone: '+91 7200278877',
+  phoneHref: 'tel:+917200278877',
+  email: 'swethajanarthanan1@gmail.com',
+  location: 'Lakshmangudi, Thiruvarur District, Tamil Nadu',
+  linkedinLabel: 'linkedin.com/in/swetha-janarthanan-2904872b0',
+  linkedinHref: 'https://www.linkedin.com/in/swetha-janarthanan-2904872b0',
+  languages: ['Tamil – Fluent', 'English – Fluent'],
+};
+
+export const experience = [
+  {
+    period: 'Aug 2024 – Aug 2026',
+    title: 'WordPress Developer',
+    company: 'Amigo Webster',
+    points: [
+      'Developed and maintained WordPress websites based on client project requirements.',
+      'Built and customized pages and layouts with Elementor; added store features with WooCommerce and plugins.',
+      'Delivered website updates and responsive page designs using HTML and CSS.',
+      'Wrote custom code snippets and CSS to extend themes and plugins for client needs.',
+      'Debugged layout and plugin issues and tested every change on desktop and mobile before publishing.',
+    ],
+  },
+  {
+    period: 'Jul 2024 – Jan 2025',
+    title: 'Full Stack Java Developer Intern',
+    company: 'Izeon Innovative Pvt. Ltd., Chennai',
+    points: [
+      'Trained in HTML, CSS, Bootstrap, JavaScript, Core Java, Spring Boot and MySQL.',
+    ],
+  },
+];
+
+export const skillGroups = [
+  {
+    title: 'AI Development Tools',
+    skills: ['Claude Code', 'Google Antigravity', 'OpenAI Codex', 'GitHub Copilot', 'Prompt Engineering'],
+  },
+  {
+    title: 'Frontend',
+    skills: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'React.js', 'Next.js', 'Tailwind CSS', 'Bootstrap', 'Responsive Design'],
+  },
+  {
+    title: 'Backend & APIs',
+    skills: ['Core Java', 'Spring Boot', 'Node.js', 'Express.js', 'REST APIs', 'JWT Auth', 'PHP'],
+  },
+  {
+    title: 'CMS & E-Commerce',
+    skills: ['WordPress', 'Elementor', 'WooCommerce', 'Plugin Customization', 'On-Page SEO'],
+  },
+  {
+    title: 'Database',
+    skills: ['MySQL', 'SQL Queries', 'MongoDB'],
+  },
+  {
+    title: 'Tools & Practices',
+    skills: ['Git', 'GitHub', 'Postman', 'VS Code', 'Figma', 'Chrome DevTools', 'Hostinger / cPanel', 'Vercel', 'OOPS', 'Agile'],
+  },
+];
+
+export const projects = [
+  {
+    title: 'E-Commerce Store',
+    short: 'Online store with checkout and order emails',
+    tech: ['WordPress', 'WooCommerce', 'Elementor', 'Razorpay'],
+    features: [
+      'Product filters, cart and coupons',
+      'Razorpay / UPI checkout',
+      'Order email notifications',
+      'Mobile-first layout with faster page loads',
+    ],
+    color: 'blue',
+  },
+  {
+    title: 'Employee Management System',
+    short: 'Full-stack CRUD app with role-based access',
+    tech: ['Spring Boot', 'MySQL', 'REST API', 'JWT'],
+    features: [
+      'Login with role-based access (Admin / Employee)',
+      'Attendance and leave requests',
+      'Employee search',
+      'REST APIs tested in Postman',
+    ],
+    color: 'beige',
+  },
+  {
+    title: 'Booking Website with Admin Dashboard',
+    short: 'Slot booking with an admin dashboard',
+    tech: ['Next.js', 'Node.js', 'Express', 'MySQL'],
+    features: [
+      'Users pick a date and book slots',
+      'Booking confirmation for users',
+      'Admin dashboard for bookings, payments and reports',
+      'Deployed on Hostinger',
+    ],
+    color: 'green',
+  },
+  {
+    title: 'Task Manager App',
+    short: 'Track tasks on a drag-and-drop board',
+    tech: ['React.js', 'Tailwind CSS', 'Node.js', 'MongoDB'],
+    features: [
+      'Create, edit and track tasks with due dates',
+      'Filters to find tasks quickly',
+      'Drag-and-drop status board',
+      'Code managed on GitHub',
+    ],
+    color: 'red',
+  },
+  {
+    title: 'Personal Portfolio',
+    short: 'Responsive portfolio deployed on Vercel',
+    tech: ['React.js', 'Tailwind CSS', 'Vercel'],
+    features: [
+      'Responsive projects, skills and contact sections',
+      'Contact form',
+      'Deployed on Vercel with GitHub CI',
+    ],
+    color: 'sky',
+  },
+];
+
+export const education = [
+  {
+    period: 'Pursuing',
+    title: 'Master of Computer Applications (MCA)',
+    place: 'Correspondence',
+  },
+  {
+    period: '2021 – 2024',
+    title: 'B.Sc. Computer Science',
+    place: 'Sulthana Abdullah Rowther College for Women, Thiruvarur · 80%',
+  },
+  {
+    period: '2019 – 2020',
+    title: 'Class XII',
+    place: 'St. Joseph Girls Hr. Sec. School, Mannargudi · 71%',
+  },
+  {
+    period: '2017 – 2018',
+    title: 'Class X',
+    place: 'Govt. Girls Hr. Sec. School, Koothanallur · 43%',
+  },
+];
