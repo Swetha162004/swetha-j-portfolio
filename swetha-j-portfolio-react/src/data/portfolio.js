@@ -66,14 +66,18 @@ export const skillGroups = [
 export const projects = [
   {
     title: 'E-Commerce Store',
-    short: 'Online store with checkout and order emails',
-    tech: ['WordPress', 'WooCommerce', 'Elementor', 'Razorpay'],
+    short: 'Full-stack store with cart, checkout and admin dashboard',
+    tech: ['React.js', 'Spring Boot', 'MySQL', 'JWT', 'REST API'],
     features: [
-      'Product filters, cart and coupons',
-      'Razorpay / UPI checkout',
-      'Order email notifications',
-      'Mobile-first layout with faster page loads',
+      'Product search, filters, sorting and real product photos',
+      'Cart, coupon, checkout and order tracking',
+      'Demo user/admin login with an admin dashboard',
+      'Simulated test payment; Spring Boot backend code on GitHub',
     ],
+    links: {
+      liveDemo: 'https://frontend-jade-seven-oz4a5qfzu5.vercel.app/',
+      github: 'https://github.com/Swetha162004/swetha-ecommerce-store',
+    },
     color: 'blue',
   },
   {

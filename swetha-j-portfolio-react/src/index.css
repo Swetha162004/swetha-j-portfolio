@@ -853,6 +853,77 @@ strong, .job__company, .contact-list a { font-weight: 700; }
 .footer h2 { font-weight: 800; }
 .footer__meta { color: rgba(255, 255, 255, 0.78); }
 
+/* ---------- project links ---------- */
+.project-card__live-badge {
+  margin-top: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 0.38rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 10px 24px rgba(20, 18, 16, 0.16);
+  backdrop-filter: blur(8px);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.project-detail__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.78rem 1.25rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, background-position 0.28s ease;
+}
+.project-link span { font-size: 1.05em; }
+.project-link:hover { transform: translateY(-3px); }
+.project-link:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 4px;
+}
+.project-link--live {
+  color: #fff;
+  background: var(--grad-main);
+  background-size: 240% auto;
+  box-shadow: 0 16px 34px rgba(219, 39, 119, 0.30);
+  animation: gradient-shift 7s ease infinite;
+}
+.project-link--live:hover {
+  background-position: right center;
+  box-shadow: 0 20px 42px rgba(124, 58, 237, 0.38);
+}
+.project-link--github {
+  color: var(--ink);
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    var(--grad-main) border-box;
+  background-size: auto, 240% auto;
+  box-shadow: 0 14px 30px rgba(20, 18, 16, 0.10);
+  animation: gradient-shift 8s ease infinite;
+}
+.project-link--github:hover { box-shadow: 0 18px 38px rgba(13, 148, 136, 0.22); }
+@media (max-width: 460px) {
+  .project-detail__actions { flex-direction: column; }
+  .project-link { width: 100%; }
+}
+
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

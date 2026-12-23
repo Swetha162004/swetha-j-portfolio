@@ -45,6 +45,11 @@ export default function Projects() {
             <span className="project-card__number">{index + 1}</span>
             <span className="project-card__title">{item.title}</span>
             <span className="project-card__short">{item.short}</span>
+            {item.links?.liveDemo && (
+              <span className="project-card__live-badge" aria-hidden="true">
+                Live Demo ↗
+              </span>
+            )}
           </button>
         ))}
       </div>
@@ -60,6 +65,32 @@ export default function Projects() {
               <li key={tech}>{tech}</li>
             ))}
           </ul>
+          {(project.links?.liveDemo || project.links?.github) && (
+            <div className="project-detail__actions">
+              {project.links.liveDemo && (
+                <a
+                  className="project-link project-link--live"
+                  href={project.links.liveDemo}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Open ${project.title} live demo in a new tab`}
+                >
+                  <span aria-hidden="true">↗</span> Live Demo
+                </a>
+              )}
+              {project.links.github && (
+                <a
+                  className="project-link project-link--github"
+                  href={project.links.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Open ${project.title} GitHub repository in a new tab`}
+                >
+                  <span aria-hidden="true">{'</>'}</span> GitHub
+                </a>
+              )}
+            </div>
+          )}
         </div>
         <ul className="project-detail__features">
           {project.features.map((feature) => (
