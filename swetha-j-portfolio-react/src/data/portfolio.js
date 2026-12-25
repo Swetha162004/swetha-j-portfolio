@@ -81,15 +81,19 @@ export const projects = [
     color: 'blue',
   },
   {
-    title: 'Employee Management System',
-    short: 'Full-stack CRUD app with role-based access',
-    tech: ['Spring Boot', 'MySQL', 'REST API', 'JWT'],
+    title: 'WorkDesk HRMS',
+    short: 'Employee, attendance, leave, payroll and reports workspace',
+    tech: ['React.js', 'Spring Boot', 'MySQL', 'JWT', 'REST API'],
     features: [
-      'Login with role-based access (Admin / Employee)',
-      'Attendance and leave requests',
-      'Employee search',
-      'REST APIs tested in Postman',
+      'Admin, Manager and Employee roles with demo login',
+      'Employee directory, attendance check-in/out and leave approval',
+      'Payroll with payslips, announcements and holiday calendar',
+      'Reports with CSV export; frontend live in demo mode, backend code on GitHub',
     ],
+    links: {
+      liveDemo: 'https://frontend-8egg.vercel.app/',
+      github: 'https://github.com/Swetha162004/swetha-workdesk-hrms',
+    },
     color: 'beige',
   },
   {
